@@ -1,1 +1,1 @@
-{"iceServers":[],"expiresAt":null}
+{"iceServers":[{"urls":["stun:stun.turnix.io:3478"]},{"urls":["turn:eu-central.turnix.io:3478?transport=udp","turn:eu-central.turnix.io:3478?transport=tcp","turns:eu-central.turnix.io:443?transport=udp","turns:eu-central.turnix.io:443?transport=tcp"],"username":"a1d3628f-9191-45d7-9306-fbe69a6aa491","credential":"b75795b3e74c5b52ccbbaafb419d951c"}],"expiresAt":"2026-12-10T03:59:49.525Z"}
