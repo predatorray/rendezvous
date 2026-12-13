@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/rendezvous/pr-preview/pr-9/static/css/main.03cc0874.css",
+    "main.js": "/rendezvous/pr-preview/pr-9/static/js/main.48df4d60.js",
+    "index.html": "/rendezvous/pr-preview/pr-9/index.html",
+    "main.03cc0874.css.map": "/rendezvous/pr-preview/pr-9/static/css/main.03cc0874.css.map",
+    "main.48df4d60.js.map": "/rendezvous/pr-preview/pr-9/static/js/main.48df4d60.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.03cc0874.css",
+    "static/js/main.48df4d60.js"
+  ]
+}
