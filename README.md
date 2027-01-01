@@ -86,6 +86,12 @@ Outputs a static bundle in `build/` ready to be served from any CDN. The
 app uses `HashRouter`, so it works on hosts that don’t support
 client-side SPA rewrites (e.g. GitHub Pages).
 
+After the React build, `scripts/prerender.cjs` renders the home page to static
+HTML once per language (`build/index.html`, `build/de/index.html`, …) with its
+own title, description, canonical and `hreflang` tags, and writes
+`build/sitemap.xml`. The page text and metadata come from `src/i18n/locales/`.
+Builds with `SITE_NOINDEX=true` (used for PR previews) are marked `noindex`.
+
 ## Deploying to GitHub Pages
 
 1. Add a `homepage` field to `package.json` pointing at your Pages URL:
@@ -94,7 +100,10 @@ client-side SPA rewrites (e.g. GitHub Pages).
    "homepage": "https://YOUR_USER.github.io/rendezvous"
    ```
 
-2. Push to GitHub, then run:
+2. Set `REACT_APP_SITE_URL` in `.env` to the same URL. It is used for the
+   canonical, Open Graph and sitemap URLs.
+
+3. Push to GitHub, then run:
 
    ```bash
    npm run deploy

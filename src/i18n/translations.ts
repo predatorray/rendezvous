@@ -13,6 +13,7 @@ import pt from './locales/pt';
 import ko from './locales/ko';
 import ru from './locales/ru';
 import { getLanguagePreference } from './LocalLanguagePreference';
+import { localeFromPath } from './localePath';
 
 const TranslationsPerLang: Record<SupportedLanguages, Translations> = {
   en,
@@ -37,6 +38,9 @@ export function detectDefaultLocale(): SupportedLanguages {
     const matched = supportLanguage(langParam);
     if (matched) return matched;
   }
+
+  const fromPath = localeFromPath(window.location.pathname);
+  if (fromPath) return fromPath;
 
   const stored = getLanguagePreference();
   if (stored) {

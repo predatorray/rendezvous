@@ -4,7 +4,7 @@ test.describe('Home page', () => {
   test('shows the app branding and the host CTA', async ({ page }) => {
     await page.goto('/');
     await expect(
-      page.getByRole('heading', { name: 'Rendezvous' }),
+      page.getByRole('heading', { name: 'Rendezvous', level: 1 }),
     ).toBeVisible();
     await expect(
       page.getByRole('button', { name: 'Host new meeting' }),

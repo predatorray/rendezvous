@@ -15,6 +15,51 @@ const ja = {
   home_error_code: 'ミーティングコードは6文字である必要があります。',
   home_footnote: 'WebRTC によるピアツーピア。アカウントもサーバーも不要。',
 
+  seo_title: '登録不要・無料のビデオ通話 | Rendezvous',
+  seo_description:
+    'ブラウザだけで使える無料のビデオ通話・Web会議。アカウント登録もダウンロードも不要で、時間制限もありません。リンクか6文字のコードを共有するだけで参加できます。',
+
+  landing_how_title: '無料ビデオ通話の始め方',
+  landing_how_1_title: '名前を入力',
+  landing_how_1_body: '登録はこれだけです。アカウントの作成もインストールも必要ありません。',
+  landing_how_2_title: 'ミーティングを開始',
+  landing_how_2_body:
+    '「新しいミーティングを開始」を押して、カメラとマイクの使用を許可します。すぐに6文字のミーティングコードが発行されます。',
+  landing_how_3_title: 'リンクを共有',
+  landing_how_3_body: '招待リンクかコードを送ります。相手はブラウザで開くだけで参加できます。',
+  landing_features_title: 'インストールなしで使えるWeb会議',
+  landing_no_signup_title: '登録もダウンロードも不要',
+  landing_no_signup_body:
+    'パソコン、スマートフォン、タブレットの WebRTC 対応ブラウザで動作します。招待された人もアカウントは不要です。',
+  landing_free_title: '無料で時間制限なし',
+  landing_free_body: '有料プランはなく、途中で通話が切れるタイマーもありません。',
+  landing_p2p_title: 'ピアツーピアのビデオ',
+  landing_p2p_body: '音声、映像、チャットは、企業の会議サーバーではなくホストのブラウザを経由して送られます。',
+  landing_group_title: 'グループ通話とチャット',
+  landing_group_body: '参加者の映像は自動でグリッド状に並びます。途中から参加した人も、それまでのチャットを読めます。',
+  landing_private_title: '録画なし',
+  landing_private_body: 'ミーティングは録画されません。チャットの履歴も、ホストがミーティングを終了すると消えます。',
+  landing_open_title: 'オープンソース',
+  landing_open_body:
+    'コードは MIT ライセンスで GitHub に公開しています。中身を確認することも、静的サイトで自分用に公開することもできます。',
+  landing_faq_title: 'Rendezvous についてのよくある質問',
+  landing_faq_free_q: '本当に無料ですか？',
+  landing_faq_free_a:
+    'はい。有料プランも、ミーティングの時間制限もありません。処理の大部分は参加者のブラウザが行うため、サイトの運営費はわずかです。',
+  landing_faq_size_q: '何人まで参加できますか？',
+  landing_faq_size_a:
+    '決まった上限はありません。ホストのブラウザが全員の映像を中継するため、ホストの上り回線の速度とパソコンの性能によって変わります。少人数での利用に向いています。',
+  landing_faq_secure_q: 'ビデオ通話は暗号化されていますか？',
+  landing_faq_secure_a:
+    'はい。各参加者とホストの間の音声、映像、チャットは WebRTC によって暗号化されます。ネットワークが直接接続を遮断している場合は、TURN サーバーが暗号化されたままのデータを中継しますが、内容を読むことはできません。コードを知っている人は誰でも参加できるため、招待したい人だけに共有してください。',
+  landing_faq_zoom_q: 'Zoom や Google Meet の代わりになりますか？',
+  landing_faq_zoom_a:
+    '短い通話や少人数のミーティングなら代わりになります。アカウントもアプリも不要です。画面共有、録画、電話での参加には対応していないので、これらが必要な場合は Zoom や Google Meet をお使いください。',
+  landing_faq_host_q: 'ホストが退出するとどうなりますか？',
+  landing_faq_host_a:
+    '通話はホストのブラウザを経由しているため、全員のミーティングが終了します。最も安定した回線につながっている端末でホストになることをおすすめします。',
+  landing_languages: '他の言語の Rendezvous',
+
   footer_author: '作者',
   footer_github: 'GitHub',
   footer_feedback: 'フィードバック',

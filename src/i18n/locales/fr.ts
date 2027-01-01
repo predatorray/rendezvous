@@ -15,6 +15,58 @@ const fr = {
   home_error_code: 'Le code de la réunion doit comporter 6 lettres.',
   home_footnote: 'Pair-à-pair via WebRTC. Pas de comptes, pas de serveurs.',
 
+  seo_title: 'Visioconférence gratuite sans inscription | Rendezvous',
+  seo_description:
+    'Lancez une visioconférence gratuite dans votre navigateur, sans compte, sans téléchargement ni limite de durée. Partagez un lien ou un code à six lettres.',
+
+  landing_how_title: 'Comment lancer un appel vidéo gratuit',
+  landing_how_1_title: 'Entrez votre nom',
+  landing_how_1_body:
+    'C’est toute l’inscription. Il n’y a pas de compte à créer ni rien à installer.',
+  landing_how_2_title: 'Lancez une réunion',
+  landing_how_2_body:
+    'Cliquez sur « Lancer une réunion » et autorisez la caméra et le microphone. Vous obtenez aussitôt un code de réunion à six lettres.',
+  landing_how_3_title: 'Partagez le lien',
+  landing_how_3_body:
+    'Envoyez le lien d’invitation ou le code. Vos invités l’ouvrent dans leur navigateur et rejoignent la réunion.',
+  landing_features_title: 'La visioconférence en ligne, sans installation',
+  landing_no_signup_title: 'Sans inscription ni téléchargement',
+  landing_no_signup_body:
+    'Rendezvous fonctionne dans tout navigateur récent compatible WebRTC, sur ordinateur, téléphone ou tablette. Vos invités n’ont pas besoin de compte non plus.',
+  landing_free_title: 'Gratuit et sans limite de durée',
+  landing_free_body:
+    'Il n’y a pas d’abonnement payant ni de minuteur qui coupe votre appel.',
+  landing_p2p_title: 'Vidéo de pair à pair',
+  landing_p2p_body:
+    'Le son, la vidéo et le chat passent par le navigateur de l’hôte et non par le serveur de réunion d’une entreprise.',
+  landing_group_title: 'Appels de groupe et chat',
+  landing_group_body:
+    'Les participants s’affichent dans une grille qui s’organise toute seule. Ceux qui arrivent en retard peuvent lire les messages précédents.',
+  landing_private_title: 'Aucun enregistrement',
+  landing_private_body:
+    'Les réunions ne sont pas enregistrées, et l’historique du chat disparaît dès que l’hôte met fin à la réunion.',
+  landing_open_title: 'Open source',
+  landing_open_body:
+    'Le code est sur GitHub sous licence MIT. Vous pouvez le lire ou héberger votre propre copie sur n’importe quel site statique.',
+  landing_faq_title: 'Questions fréquentes sur Rendezvous',
+  landing_faq_free_q: 'Rendezvous est-il vraiment gratuit ?',
+  landing_faq_free_a:
+    'Oui. Il n’y a ni abonnement payant ni limite de durée. Les navigateurs des participants font l’essentiel du travail, le site coûte donc très peu à faire tourner.',
+  landing_faq_size_q: 'Combien de personnes peuvent participer à une réunion ?',
+  landing_faq_size_a:
+    'Il n’y a pas de limite fixe. Le navigateur de l’hôte retransmet la vidéo de chacun : tout dépend donc de son débit montant et de son ordinateur. Rendezvous convient surtout aux petits groupes.',
+  landing_faq_secure_q: 'Les appels vidéo sont-ils chiffrés ?',
+  landing_faq_secure_a:
+    'Oui. WebRTC chiffre le son, la vidéo et le chat entre chaque invité et l’hôte. Si un réseau bloque les connexions directes, un relais TURN transmet les données chiffrées sans pouvoir les lire. Toute personne qui a le code peut entrer : ne le donnez qu’à celles que vous voulez inviter.',
+  landing_faq_zoom_q:
+    'Rendezvous est-il une alternative à Zoom ou Google Meet ?',
+  landing_faq_zoom_a:
+    'Pour un appel rapide ou une réunion en petit groupe, oui. Personne n’a besoin de compte ni d’application. Il n’y a pas de partage d’écran, d’enregistrement ni d’accès par téléphone : si vous en avez besoin, utilisez plutôt l’un de ces services.',
+  landing_faq_host_q: 'Que se passe-t-il quand l’hôte quitte la réunion ?',
+  landing_faq_host_a:
+    'La réunion se termine pour tout le monde, car l’appel passe par le navigateur de l’hôte. Lancez la réunion depuis l’appareil qui a la connexion la plus stable.',
+  landing_languages: 'Rendezvous dans d’autres langues',
+
   footer_author: 'Auteur',
   footer_github: 'GitHub',
   footer_feedback: 'Retour',

@@ -13,6 +13,7 @@ import { SUPPORTED_LANGUAGES, SupportedLanguages } from './translations.type';
 import { getTranslations } from './translations';
 import useLangContext, { useT } from './useLangContext';
 import { setLanguagePreference } from './LocalLanguagePreference';
+import { replaceLocaleInUrl } from './localePath';
 
 interface Props {
   variant?: 'button' | 'icon';
@@ -70,6 +71,7 @@ export default function LanguageMenu({ variant = 'button' }: Props) {
               onClick={() => {
                 setLang(code as SupportedLanguages);
                 setLanguagePreference(code);
+                replaceLocaleInUrl(code);
                 setAnchorEl(null);
               }}
             >

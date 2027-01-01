@@ -1,5 +1,5 @@
 <div align="center">
-    <a href="https://www.predatorray.me/rendezvous/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
+    <a href="https://www.predatorray.me/rendezvous/de/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
     <h3><em>wo Gespräche zusammenkommen – serverlos.</em></h3>
 </div>
 
@@ -29,7 +29,7 @@
 
 ---
 
-👉 **Online ausprobieren: <https://www.predatorray.me/rendezvous/>**
+👉 **Online ausprobieren: <https://www.predatorray.me/rendezvous/de/>**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/screenshot-meeting.png" height="300" alt="Meeting Screenshot"/>
@@ -95,7 +95,10 @@ Hosts, die keine clientseitigen SPA-Rewrites unterstützen (z. B. GitHub Pages).
    "homepage": "https://YOUR_USER.github.io/rendezvous"
    ```
 
-2. Pushe nach GitHub und führe dann aus:
+2. Setze `REACT_APP_SITE_URL` in `.env` auf dieselbe URL. Sie wird für die
+   Canonical-, Open-Graph- und Sitemap-URLs verwendet.
+
+3. Pushe nach GitHub und führe dann aus:
 
    ```bash
    npm run deploy

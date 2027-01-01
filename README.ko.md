@@ -1,5 +1,5 @@
 <div align="center">
-    <a href="https://www.predatorray.me/rendezvous/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
+    <a href="https://www.predatorray.me/rendezvous/ko/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
     <h3><em>대화가 만나는 곳, 서버 없이.</em></h3>
 </div>
 
@@ -29,7 +29,7 @@
 
 ---
 
-👉 **온라인에서 사용해 보기: <https://www.predatorray.me/rendezvous/>**
+👉 **온라인에서 사용해 보기: <https://www.predatorray.me/rendezvous/ko/>**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/screenshot-meeting.png" height="300" alt="Meeting Screenshot"/>
@@ -96,7 +96,10 @@ npm run build
    "homepage": "https://YOUR_USER.github.io/rendezvous"
    ```
 
-2. GitHub에 푸시한 다음 실행합니다:
+2. `.env`의 `REACT_APP_SITE_URL`에도 같은 URL을 설정합니다. canonical,
+   Open Graph, 사이트맵 URL에 사용됩니다.
+
+3. GitHub에 푸시한 다음 실행합니다:
 
    ```bash
    npm run deploy

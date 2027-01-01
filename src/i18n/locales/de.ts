@@ -15,6 +15,58 @@ const de = {
   home_error_code: 'Der Meeting-Code muss aus 6 Buchstaben bestehen.',
   home_footnote: 'Peer-to-Peer über WebRTC. Keine Konten, keine Server.',
 
+  seo_title: 'Kostenlose Videokonferenz ohne Anmeldung | Rendezvous',
+  seo_description:
+    'Starte eine kostenlose Videokonferenz im Browser: ohne Anmeldung, ohne Download und ohne Zeitlimit. Teile einfach einen Link oder einen Code.',
+
+  landing_how_title: 'So startest du einen kostenlosen Videoanruf',
+  landing_how_1_title: 'Namen eingeben',
+  landing_how_1_body:
+    'Mehr Anmeldung gibt es nicht. Du brauchst kein Konto und musst nichts installieren.',
+  landing_how_2_title: 'Meeting starten',
+  landing_how_2_body:
+    'Klicke auf „Neues Meeting starten“ und erlaube den Zugriff auf Kamera und Mikrofon. Du bekommst sofort einen Meeting-Code aus sechs Buchstaben.',
+  landing_how_3_title: 'Link teilen',
+  landing_how_3_body:
+    'Verschicke den Einladungslink oder den Code. Deine Gäste öffnen ihn im Browser und treten bei.',
+  landing_features_title: 'Online-Videokonferenzen ohne Installation',
+  landing_no_signup_title: 'Ohne Anmeldung und Download',
+  landing_no_signup_body:
+    'Rendezvous läuft in jedem modernen Browser mit WebRTC, auf Computer, Smartphone und Tablet. Auch deine Gäste brauchen kein Konto.',
+  landing_free_title: 'Kostenlos und ohne Zeitlimit',
+  landing_free_body:
+    'Es gibt keinen Bezahltarif und keinen Timer, der den Anruf beendet.',
+  landing_p2p_title: 'Peer-to-Peer-Video',
+  landing_p2p_body:
+    'Ton, Video und Chat laufen über den Browser des Hosts und nicht über den Meeting-Server eines Unternehmens.',
+  landing_group_title: 'Gruppenanrufe und Chat',
+  landing_group_body:
+    'Alle erscheinen in einem Raster, das sich selbst anordnet. Wer später dazukommt, kann die bisherigen Chatnachrichten lesen.',
+  landing_private_title: 'Keine Aufzeichnung',
+  landing_private_body:
+    'Meetings werden nicht aufgezeichnet, und der Chatverlauf ist weg, sobald der Host das Meeting beendet.',
+  landing_open_title: 'Open Source',
+  landing_open_body:
+    'Der Code steht unter der MIT-Lizenz auf GitHub. Du kannst ihn lesen oder eine eigene Kopie auf jeder statischen Website hosten.',
+  landing_faq_title: 'Häufige Fragen zu Rendezvous',
+  landing_faq_free_q: 'Ist Rendezvous wirklich kostenlos?',
+  landing_faq_free_a:
+    'Ja. Es gibt keinen Bezahltarif und kein Zeitlimit für Meetings. Den größten Teil der Arbeit erledigen die Browser der Teilnehmer, deshalb kostet der Betrieb der Website sehr wenig.',
+  landing_faq_size_q: 'Wie viele Personen können an einem Meeting teilnehmen?',
+  landing_faq_size_a:
+    'Es gibt keine feste Grenze. Der Browser des Hosts leitet das Video aller Teilnehmer weiter, also kommt es auf seine Upload-Geschwindigkeit und seinen Computer an. Am besten eignet sich Rendezvous für kleine Gruppen.',
+  landing_faq_secure_q: 'Sind die Videoanrufe verschlüsselt?',
+  landing_faq_secure_a:
+    'Ja. WebRTC verschlüsselt Ton, Video und Chat zwischen jedem Gast und dem Host. Blockiert ein Netzwerk direkte Verbindungen, leitet ein TURN-Server die verschlüsselten Daten weiter, ohne sie lesen zu können. Wer den Code hat, kann beitreten. Gib ihn deshalb nur an Personen weiter, die du dabeihaben möchtest.',
+  landing_faq_zoom_q:
+    'Ist Rendezvous eine Alternative zu Zoom oder Google Meet?',
+  landing_faq_zoom_a:
+    'Für spontane Anrufe und kleine Gruppen ja. Niemand braucht ein Konto oder eine App. Bildschirmfreigabe, Aufzeichnung und Telefoneinwahl gibt es nicht. Wenn du diese Funktionen brauchst, nimm einen der beiden Dienste.',
+  landing_faq_host_q: 'Was passiert, wenn der Host das Meeting verlässt?',
+  landing_faq_host_a:
+    'Das Meeting endet für alle, weil der Anruf über den Browser des Hosts läuft. Starte das Meeting deshalb auf dem Gerät mit der stabilsten Verbindung.',
+  landing_languages: 'Rendezvous in anderen Sprachen',
+
   footer_author: 'Autor',
   footer_github: 'GitHub',
   footer_feedback: 'Feedback',

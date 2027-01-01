@@ -6,6 +6,7 @@ import zh from './locales/zh';
 
 describe('LanguageMenu', () => {
   beforeEach(() => localStorage.clear());
+  afterEach(() => window.history.replaceState(null, '', '/'));
 
   it('renders the current language as button label', () => {
     renderWithProviders(<LanguageMenu />);
@@ -26,5 +27,13 @@ describe('LanguageMenu', () => {
     const zhItem = await screen.findByText(zh.lang);
     userEvent.click(zhItem);
     expect(localStorage.getItem('rendezvous.lang')).toBe('zh');
+  });
+
+  it('updates the URL and the document language when switching', async () => {
+    renderWithProviders(<LanguageMenu />);
+    userEvent.click(screen.getByRole('button', { name: en.language_change }));
+    userEvent.click(await screen.findByText(zh.lang));
+    expect(window.location.pathname).toBe('/zh/');
+    expect(document.documentElement.lang).toBe('zh');
   });
 });

@@ -15,6 +15,57 @@ const pt = {
   home_error_code: 'O código da reunião deve ter 6 letras.',
   home_footnote: 'Ponto a ponto via WebRTC. Sem contas, sem servidores.',
 
+  seo_title: 'Videochamada grátis sem cadastro nem download | Rendezvous',
+  seo_description:
+    'Faça uma videochamada grátis direto no navegador, sem conta, sem download e sem limite de tempo. Basta compartilhar um link ou um código de seis letras.',
+
+  landing_how_title: 'Como fazer uma videochamada grátis',
+  landing_how_1_title: 'Digite seu nome',
+  landing_how_1_body:
+    'Esse é todo o cadastro. Não é preciso criar conta nem instalar nada.',
+  landing_how_2_title: 'Inicie uma reunião',
+  landing_how_2_body:
+    'Clique em “Iniciar nova reunião” e permita o uso da câmera e do microfone. Você recebe na hora um código de reunião de seis letras.',
+  landing_how_3_title: 'Compartilhe o link',
+  landing_how_3_body:
+    'Envie o link de convite ou o código. Seus convidados abrem no navegador e entram.',
+  landing_features_title: 'Videoconferência online sem instalar nada',
+  landing_no_signup_title: 'Sem cadastro e sem download',
+  landing_no_signup_body:
+    'O Rendezvous funciona em qualquer navegador moderno com WebRTC, no computador, celular ou tablet. Seus convidados também não precisam de conta.',
+  landing_free_title: 'Grátis e sem limite de tempo',
+  landing_free_body: 'Não há plano pago nem cronômetro que encerre a chamada.',
+  landing_p2p_title: 'Vídeo ponto a ponto (P2P)',
+  landing_p2p_body:
+    'O áudio, o vídeo e o chat passam pelo navegador do anfitrião, e não pelo servidor de reuniões de uma empresa.',
+  landing_group_title: 'Chamadas em grupo e chat',
+  landing_group_body:
+    'Todos aparecem em uma grade que se organiza sozinha. Quem entra depois consegue ler as mensagens anteriores do chat.',
+  landing_private_title: 'Sem gravações',
+  landing_private_body:
+    'As reuniões não são gravadas, e o histórico do chat some quando o anfitrião encerra a reunião.',
+  landing_open_title: 'Código aberto',
+  landing_open_body:
+    'O código está no GitHub sob a licença MIT. Você pode ler o código ou hospedar sua própria cópia em qualquer site estático.',
+  landing_faq_title: 'Perguntas frequentes sobre o Rendezvous',
+  landing_faq_free_q: 'O Rendezvous é grátis mesmo?',
+  landing_faq_free_a:
+    'Sim. Não há plano pago nem limite de tempo nas reuniões. Os navegadores dos participantes fazem a maior parte do trabalho, por isso o site custa muito pouco para manter.',
+  landing_faq_size_q: 'Quantas pessoas podem entrar em uma reunião?',
+  landing_faq_size_a:
+    'Não há limite fixo. O navegador do anfitrião retransmite o vídeo de todos, então depende da velocidade de upload e do computador dele. Funciona melhor com grupos pequenos.',
+  landing_faq_secure_q: 'As videochamadas são criptografadas?',
+  landing_faq_secure_a:
+    'Sim. O WebRTC criptografa o áudio, o vídeo e o chat entre cada convidado e o anfitrião. Se uma rede bloquear conexões diretas, um servidor TURN repassa os dados criptografados sem conseguir lê-los. Qualquer pessoa com o código pode entrar, então compartilhe só com quem você quer na chamada.',
+  landing_faq_zoom_q:
+    'O Rendezvous é uma alternativa ao Zoom ou ao Google Meet?',
+  landing_faq_zoom_a:
+    'Para chamadas rápidas e reuniões de grupos pequenos, sim. Ninguém precisa de conta nem de aplicativo. Ele não tem compartilhamento de tela, gravação nem entrada por telefone. Se você precisa desses recursos, use um desses serviços.',
+  landing_faq_host_q: 'O que acontece quando o anfitrião sai?',
+  landing_faq_host_a:
+    'A reunião termina para todos, porque a chamada passa pelo navegador do anfitrião. Inicie a reunião no dispositivo com a conexão mais estável.',
+  landing_languages: 'Rendezvous em outros idiomas',
+
   footer_author: 'Autor',
   footer_github: 'GitHub',
   footer_feedback: 'Feedback',
