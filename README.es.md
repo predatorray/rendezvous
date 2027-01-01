@@ -1,5 +1,5 @@
 <div align="center">
-    <a href="https://www.predatorray.me/rendezvous/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
+    <a href="https://www.predatorray.me/rendezvous/es/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
     <h3><em>donde las conversaciones se encuentran, sin servidores.</em></h3>
 </div>
 
@@ -29,7 +29,7 @@
 
 ---
 
-👉 **Pruébala en línea: <https://www.predatorray.me/rendezvous/>**
+👉 **Pruébala en línea: <https://www.predatorray.me/rendezvous/es/>**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/screenshot-meeting.png" height="300" alt="Meeting Screenshot"/>
@@ -95,7 +95,10 @@ admiten reescrituras de SPA del lado del cliente (p. ej. GitHub Pages).
    "homepage": "https://YOUR_USER.github.io/rendezvous"
    ```
 
-2. Sube los cambios a GitHub y luego ejecuta:
+2. Asigna la misma URL a `REACT_APP_SITE_URL` en `.env`. Se usa en las URL
+   canónicas, de Open Graph y del sitemap.
+
+3. Sube los cambios a GitHub y luego ejecuta:
 
    ```bash
    npm run deploy

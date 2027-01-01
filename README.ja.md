@@ -1,5 +1,5 @@
 <div align="center">
-    <a href="https://www.predatorray.me/rendezvous/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
+    <a href="https://www.predatorray.me/rendezvous/ja/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
     <h3><em>会話が出会う場所、サーバーレスに。</em></h3>
 </div>
 
@@ -29,7 +29,7 @@
 
 ---
 
-👉 **オンラインで試す: <https://www.predatorray.me/rendezvous/>**
+👉 **オンラインで試す: <https://www.predatorray.me/rendezvous/ja/>**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/screenshot-meeting.png" height="300" alt="Meeting Screenshot"/>
@@ -96,7 +96,10 @@ npm run build
    "homepage": "https://YOUR_USER.github.io/rendezvous"
    ```
 
-2. GitHub にプッシュしてから、次を実行します:
+2. `.env` の `REACT_APP_SITE_URL` にも同じ URL を設定します。canonical、
+   Open Graph、サイトマップの URL に使われます。
+
+3. GitHub にプッシュしてから、次を実行します:
 
    ```bash
    npm run deploy

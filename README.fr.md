@@ -1,5 +1,5 @@
 <div align="center">
-    <a href="https://www.predatorray.me/rendezvous/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
+    <a href="https://www.predatorray.me/rendezvous/fr/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
     <h3><em>là où les conversations se rejoignent, sans serveur.</em></h3>
 </div>
 
@@ -29,7 +29,7 @@
 
 ---
 
-👉 **Essayez-la en ligne : <https://www.predatorray.me/rendezvous/>**
+👉 **Essayez-la en ligne : <https://www.predatorray.me/rendezvous/fr/>**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/screenshot-meeting.png" height="300" alt="Meeting Screenshot"/>
@@ -96,7 +96,10 @@ exemple GitHub Pages).
    "homepage": "https://YOUR_USER.github.io/rendezvous"
    ```
 
-2. Poussez sur GitHub, puis exécutez :
+2. Donnez la même URL à `REACT_APP_SITE_URL` dans `.env`. Elle sert aux URL
+   canoniques, Open Graph et du sitemap.
+
+3. Poussez sur GitHub, puis exécutez :
 
    ```bash
    npm run deploy

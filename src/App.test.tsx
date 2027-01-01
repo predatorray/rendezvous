@@ -40,6 +40,7 @@ describe('App routing', () => {
     expect(
       screen.getByRole('button', { name: en.home_host })
     ).toBeInTheDocument();
+    expect(document.title).toBe(en.seo_title);
   });
 
   it('routes unknown paths to /', () => {
@@ -58,5 +59,6 @@ describe('App routing', () => {
     localStorage.clear();
     renderAt('/m/abcdef');
     expect(screen.getByText(/Join meeting/)).toBeInTheDocument();
+    expect(document.title).toBe('Rendezvous');
   });
 });

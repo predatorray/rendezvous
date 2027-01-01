@@ -23,6 +23,7 @@ import RedditIcon from '@mui/icons-material/Reddit';
 import EmailIcon from '@mui/icons-material/Email';
 import { useT } from '../i18n/useLangContext';
 import { displayMeetingCode } from '../util/code';
+import { ROOT_LOCALE, localePath } from '../i18n/localePath';
 
 interface Props {
   open: boolean;
@@ -87,7 +88,9 @@ export default function ShareDialog({ open, onClose, code }: Props) {
   const [copiedField, setCopiedField] = useState<'code' | 'link' | null>(null);
 
   const shownCode = displayMeetingCode(code);
-  const link = `${window.location.origin}${window.location.pathname}#/m/${shownCode}`;
+  // Invites use the site root, where guests get their own language instead of
+  // the host's.
+  const link = `${window.location.origin}${localePath(ROOT_LOCALE)}#/m/${shownCode}`;
   const shareText = t.share_text(shownCode);
   const shareSubject = t.share_subject;
   const canNativeShare =

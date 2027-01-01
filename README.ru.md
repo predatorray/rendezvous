@@ -1,5 +1,5 @@
 <div align="center">
-    <a href="https://www.predatorray.me/rendezvous/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
+    <a href="https://www.predatorray.me/rendezvous/ru/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
     <h3><em>где встречаются разговоры — без сервера.</em></h3>
 </div>
 
@@ -29,7 +29,7 @@
 
 ---
 
-👉 **Попробовать онлайн: <https://www.predatorray.me/rendezvous/>**
+👉 **Попробовать онлайн: <https://www.predatorray.me/rendezvous/ru/>**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/screenshot-meeting.png" height="300" alt="Meeting Screenshot"/>
@@ -95,7 +95,10 @@ npm run build
    "homepage": "https://YOUR_USER.github.io/rendezvous"
    ```
 
-2. Отправьте изменения в GitHub, затем выполните:
+2. Укажите тот же URL в `REACT_APP_SITE_URL` в файле `.env`. Он используется
+   для канонических ссылок, Open Graph и карты сайта.
+
+3. Отправьте изменения в GitHub, затем выполните:
 
    ```bash
    npm run deploy

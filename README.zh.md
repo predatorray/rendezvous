@@ -1,5 +1,5 @@
 <div align="center">
-    <a href="https://www.predatorray.me/rendezvous/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
+    <a href="https://www.predatorray.me/rendezvous/zh/" target="_blank"><img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/rendezvous-title.svg" alt="Rendezvous" height="72" /></a>
     <h3><em>海内存知己，天涯若比邻。</em></h3>
 </div>
 
@@ -29,7 +29,7 @@
 
 ---
 
-👉 **在线体验：<https://www.predatorray.me/rendezvous/>**
+👉 **在线体验：<https://www.predatorray.me/rendezvous/zh/>**
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/predatorray/rendezvous/assets/screenshot-meeting.png" height="300" alt="Meeting Screenshot"/>
@@ -93,7 +93,10 @@ npm run build
    "homepage": "https://YOUR_USER.github.io/rendezvous"
    ```
 
-2. 推送到 GitHub，然后运行：
+2. 在 `.env` 中将 `REACT_APP_SITE_URL` 设为同一个 URL，它用于 canonical、
+   Open Graph 和站点地图中的链接。
+
+3. 推送到 GitHub，然后运行：
 
    ```bash
    npm run deploy

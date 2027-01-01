@@ -23,6 +23,8 @@ import {
 import { getStoredName, setStoredName } from '../util/storage';
 import { useT } from '../i18n/useLangContext';
 import LanguageMenu from '../i18n/LanguageMenu';
+import LanguageLinks from '../i18n/LanguageLinks';
+import LandingContent from '../components/LandingContent';
 
 type Mode = 'host' | 'join';
 
@@ -113,7 +115,12 @@ export default function HomePage() {
       </Box>
       <Container
         maxWidth="lg"
-        sx={{ flex: 1, display: 'flex', alignItems: 'center' }}
+        sx={{
+          // Nearly fills the first screen; the landing content peeks in below.
+          minHeight: { md: 'calc(100vh - 160px)' },
+          display: 'flex',
+          alignItems: 'center',
+        }}
       >
         <Box
           sx={{
@@ -132,6 +139,7 @@ export default function HomePage() {
           >
             <Typography
               variant="h2"
+              component="h1"
               sx={{
                 fontWeight: 700,
                 letterSpacing: -2,
@@ -148,6 +156,7 @@ export default function HomePage() {
             </Typography>
             <Typography
               variant="h5"
+              component="p"
               sx={{
                 fontWeight: 500,
                 opacity: 0.9,
@@ -247,10 +256,12 @@ export default function HomePage() {
           </Box>
         </Box>
       </Container>
+      <LandingContent />
+      <LanguageLinks />
       <Box
         component="footer"
         sx={{
-          mt: { xs: 4, md: 6 },
+          mt: 3,
           display: 'flex',
           justifyContent: 'center',
           gap: 3,

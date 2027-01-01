@@ -15,6 +15,51 @@ const ko = {
   home_error_code: '회의 코드는 6글자여야 합니다.',
   home_footnote: 'WebRTC를 통한 P2P. 계정도 서버도 없습니다.',
 
+  seo_title: '무료 화상회의, 회원가입·다운로드 없이 | Rendezvous',
+  seo_description:
+    '브라우저에서 바로 시작하는 무료 화상회의입니다. 회원가입도 다운로드도 시간 제한도 없습니다. 링크나 여섯 글자 코드를 공유하면 P2P로 연결됩니다.',
+
+  landing_how_title: '무료 화상 통화를 시작하는 방법',
+  landing_how_1_title: '이름 입력',
+  landing_how_1_body: '가입 절차는 이것이 전부입니다. 계정을 만들거나 프로그램을 설치할 필요가 없습니다.',
+  landing_how_2_title: '회의 시작',
+  landing_how_2_body:
+    '‘새 회의 시작’을 누르고 카메라와 마이크 사용을 허용하세요. 여섯 글자 회의 코드가 바로 만들어집니다.',
+  landing_how_3_title: '링크 공유',
+  landing_how_3_body: '초대 링크나 코드를 보내세요. 상대방은 브라우저에서 열어 바로 참여할 수 있습니다.',
+  landing_features_title: '설치 없이 쓰는 온라인 화상회의',
+  landing_no_signup_title: '회원가입·다운로드 불필요',
+  landing_no_signup_body:
+    '컴퓨터, 휴대폰, 태블릿에서 WebRTC를 지원하는 최신 브라우저라면 어디서나 작동합니다. 초대받은 사람도 계정이 필요 없습니다.',
+  landing_free_title: '무료, 시간 제한 없음',
+  landing_free_body: '유료 요금제도, 통화를 끊는 타이머도 없습니다.',
+  landing_p2p_title: 'P2P 화상 통화',
+  landing_p2p_body: '음성, 영상, 채팅은 기업의 회의 서버가 아니라 호스트의 브라우저를 거쳐 전달됩니다.',
+  landing_group_title: '그룹 통화와 채팅',
+  landing_group_body: '참가자 화면이 격자로 자동 배치됩니다. 늦게 들어온 사람도 이전 채팅을 읽을 수 있습니다.',
+  landing_private_title: '녹화 없음',
+  landing_private_body: '회의는 녹화되지 않으며, 호스트가 회의를 종료하면 채팅 기록도 사라집니다.',
+  landing_open_title: '오픈 소스',
+  landing_open_body:
+    '코드는 MIT 라이선스로 GitHub에 공개되어 있습니다. 직접 읽어 보거나 정적 사이트에 나만의 사본을 호스팅할 수 있습니다.',
+  landing_faq_title: 'Rendezvous 자주 묻는 질문',
+  landing_faq_free_q: '정말 무료인가요?',
+  landing_faq_free_a:
+    '네. 유료 요금제도, 회의 시간 제한도 없습니다. 대부분의 작업을 참가자의 브라우저가 처리하므로 사이트 운영비가 거의 들지 않습니다.',
+  landing_faq_size_q: '회의에 몇 명까지 참여할 수 있나요?',
+  landing_faq_size_a:
+    '정해진 제한은 없습니다. 호스트의 브라우저가 모든 참가자의 영상을 전달하기 때문에 호스트의 업로드 속도와 컴퓨터 성능에 따라 달라집니다. 소규모 모임에 가장 적합합니다.',
+  landing_faq_secure_q: '화상 통화는 암호화되나요?',
+  landing_faq_secure_a:
+    '네. WebRTC가 각 참가자와 호스트 사이의 음성, 영상, 채팅을 암호화합니다. 네트워크가 직접 연결을 막으면 TURN 서버가 암호화된 데이터를 중계하지만 내용을 읽을 수는 없습니다. 코드를 아는 사람은 누구나 참여할 수 있으니 초대하려는 사람에게만 공유하세요.',
+  landing_faq_zoom_q: 'Zoom이나 Google Meet 대신 쓸 수 있나요?',
+  landing_faq_zoom_a:
+    '간단한 통화나 소규모 회의라면 그렇습니다. 계정도 앱도 필요 없습니다. 화면 공유, 녹화, 전화 참여 기능은 없으므로 이런 기능이 필요하면 Zoom이나 Google Meet을 이용하세요.',
+  landing_faq_host_q: '호스트가 나가면 어떻게 되나요?',
+  landing_faq_host_a:
+    '통화가 호스트의 브라우저를 거치기 때문에 모두의 회의가 종료됩니다. 연결이 가장 안정적인 기기에서 회의를 시작하세요.',
+  landing_languages: '다른 언어로 보기',
+
   footer_author: '제작자',
   footer_github: 'GitHub',
   footer_feedback: '피드백',

@@ -36,6 +36,17 @@ describe('ShareDialog', () => {
     expect(link).toBeDefined();
   });
 
+  it('leaves the host’s language out of the invite link', () => {
+    window.history.replaceState(null, '', '/de/');
+    renderWithProviders(
+      <ShareDialog open onClose={() => {}} code={CODE} />
+    );
+    expect(
+      screen.getByDisplayValue(`${window.location.origin}/#/m/${DISPLAY}`)
+    ).toBeInTheDocument();
+    window.history.replaceState(null, '', '/');
+  });
+
   it('copies the code via the copy button', async () => {
     const writeText = setupClipboard();
     renderWithProviders(

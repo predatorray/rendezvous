@@ -15,6 +15,56 @@ const en = {
   home_error_code: 'Meeting code must be 6 letters.',
   home_footnote: 'Peer-to-peer via WebRTC. No accounts, no servers.',
 
+  seo_title: 'Free Video Calls, No Sign-Up or Download | Rendezvous',
+  seo_description:
+    'Start a free video call in your browser. No account, no download, no time limit. Share a link or six-letter code and connect peer-to-peer over WebRTC.',
+
+  landing_how_title: 'How to start a free video call',
+  landing_how_1_title: 'Enter your name',
+  landing_how_1_body:
+    'That is the whole sign-up. There is no account to create and nothing to install.',
+  landing_how_2_title: 'Host a meeting',
+  landing_how_2_body:
+    'Choose “Host new meeting” and allow your camera and microphone. You get a six-letter meeting code right away.',
+  landing_how_3_title: 'Share the link',
+  landing_how_3_body:
+    'Send the invite link or the code. Your guests open it in their browser and join.',
+  landing_features_title: 'Online video meetings without the setup',
+  landing_no_signup_title: 'No sign-up, no download',
+  landing_no_signup_body:
+    'Rendezvous runs in any modern browser with WebRTC, on a computer, phone or tablet. Guests don’t need an account either.',
+  landing_free_title: 'Free, with no time limit',
+  landing_free_body: 'There is no paid plan and no timer that ends your call.',
+  landing_p2p_title: 'Peer-to-peer video',
+  landing_p2p_body:
+    'Audio, video and chat travel through the host’s browser instead of a company’s meeting server.',
+  landing_group_title: 'Group calls and chat',
+  landing_group_body:
+    'Everyone appears in a grid that arranges itself. People who join late can read the earlier chat messages.',
+  landing_private_title: 'No recordings',
+  landing_private_body:
+    'Meetings are not recorded, and the chat history is gone once the host ends the meeting.',
+  landing_open_title: 'Open source',
+  landing_open_body:
+    'The code is on GitHub under the MIT license. You can read it, or host your own copy on any static site.',
+  landing_faq_title: 'Questions about Rendezvous',
+  landing_faq_free_q: 'Is Rendezvous really free?',
+  landing_faq_free_a:
+    'Yes. There is no paid plan and no time limit on meetings. The browsers in the call do most of the work, so the site costs very little to run.',
+  landing_faq_size_q: 'How many people can join a meeting?',
+  landing_faq_size_a:
+    'There is no fixed limit. The host’s browser forwards everyone’s video, so the host’s upload speed and computer decide how many people fit. It works best for small groups.',
+  landing_faq_secure_q: 'Are video calls encrypted?',
+  landing_faq_secure_a:
+    'Yes. WebRTC encrypts audio, video and chat between each guest and the host. If a network blocks direct connections, a TURN relay passes the encrypted traffic along without being able to read it. Anyone who has the code can join, so share it only with people you want in the call.',
+  landing_faq_zoom_q: 'Is Rendezvous an alternative to Zoom or Google Meet?',
+  landing_faq_zoom_a:
+    'For quick calls and small group meetings, yes. Nobody needs an account or an app. It has no screen sharing, recording or phone dial-in, so use one of those services if you need them.',
+  landing_faq_host_q: 'What happens when the host leaves?',
+  landing_faq_host_a:
+    'The meeting ends for everyone, because the host’s browser carries the call. Host from the device with the most stable connection.',
+  landing_languages: 'Rendezvous in other languages',
+
   footer_author: 'Author',
   footer_github: 'GitHub',
   footer_feedback: 'Feedback',
